@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Truth Table Generator</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- 🔷 Header -->
+  <header class="main-header">
+    <div class="container">
+      <h2>🔢 Logic Masters</h2>
+      <p>Visualize truth tables for any logical expression</p>
+    </div>
+  </header>
+
+  <!-- 🟩 Main Content -->
+  <main class="container">
+    <h1>Truth Table Generator</h1>
+    <form id="logicForm" aria-describedby="form-description">
+      <label for="expression">Enter Logical Expression (use A, B, etc. and operators like AND, OR, NOT, XOR, NAND, NOR, XNOR):</label>
+      <input type="text" id="expression" name="expression" required placeholder="e.g. A AND B OR NOT C" />
+      <button type="submit">Generate</button>
+      <small id="form-description">Use uppercase letters for variables (A, B, C...) and operators AND, OR, NOT, XOR, XNOR, NAND, NOR.</small>
+    </form>
+    <div id="truthTable" aria-live="polite"></div>
+  </main>
+
+  <!-- 🔻 Footer -->
+  <footer class="main-footer">
+    <div class="container">
+      <p>&copy; 2025 Logic Master. Built for the project of DMGT.</p>
+    </div>
+  </footer>
+</body>
+</html>
